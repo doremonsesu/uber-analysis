@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Streamlit App",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${env:USERPROFILE}\\AppData\\Roaming\\Python\\Python313\\Scripts\\streamlit.exe",
+      "args": [
+        "run",
+        "${workspaceFolder}\\app.py"
+      ],
+      "console": "integratedTerminal"
+    }
+  ]
+}
